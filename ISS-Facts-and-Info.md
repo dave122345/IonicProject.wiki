@@ -1,4 +1,4 @@
-The next page is the ISS Facts and Info page.
+**This is a info for the user on the ISS Facts and Info page**
 
 The first thing you'll see on this page is Who is on the station right now.
 
