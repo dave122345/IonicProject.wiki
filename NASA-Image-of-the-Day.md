@@ -1,4 +1,4 @@
-**This is a info for the user on the Nasa Image of the Day page.**
+**This is a info for the user on the Nasa Image of the Day page**
 
 This page requests from the NASA API to show their Image of the Day.
 
