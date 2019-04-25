@@ -1,5 +1,3 @@
-**Welcome to the Space Ionic App wiki!**
-
 When you launch my App you will see the main menu. This menu has three options:
 
 1. Nasa Image of the Day (can also be a video)
