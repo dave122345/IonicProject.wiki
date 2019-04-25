@@ -1,4 +1,5 @@
 **This is a info for the user on the Nasa Mars Rover Curiosity page**
+
 This page shows 3 images taken by the NASA Mars Rover Curiosity.
 
 The format of this page is: 
